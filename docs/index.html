@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Download Fed2 Map Studio for Windows.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src https://api.github.com; img-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Download Fed2 Map Studio</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./downloads.js"></script>
+</head>
+<body>
+  <main>
+    <p class="eyebrow">Independent community tool</p>
+    <h1>Fed2 Map Studio</h1>
+    <p class="lede">Build, inspect, validate, and locally play Federation 2 map packages without changing your original files.</p>
+
+    <section class="release-card" aria-labelledby="release-heading">
+      <div>
+        <p class="eyebrow">Latest Windows release</p>
+        <h2 id="release-heading">Checking for the latest version…</h2>
+        <p id="release-summary" class="muted" role="status" aria-live="polite">Contacting the public GitHub release feed.</p>
+      </div>
+      <div id="downloads" class="downloads" hidden>
+        <a id="installer-link" class="primary" href="https://github.com/ralphcma/fed2-map-studio-releases/releases/latest">Download installer</a>
+        <a id="portable-link" href="https://github.com/ralphcma/fed2-map-studio-releases/releases/latest">Download portable edition</a>
+      </div>
+      <a class="text-link" href="https://github.com/ralphcma/fed2-map-studio-releases/releases">View every release and checksum</a>
+    </section>
+
+    <section class="details">
+      <article><h2>Installed edition</h2><p>Recommended for most users. Future releases can be checked, downloaded, and installed from the application’s Settings page.</p></article>
+      <article><h2>Portable edition</h2><p>Runs without installation. Portable copies open this page when an update is available so you remain in control of replacing the executable.</p></article>
+      <article><h2>Private by design</h2><p>Map packages remain on your computer. The application contacts this public release feed only when you explicitly check for an update.</p></article>
+    </section>
+
+    <footer>
+      <p>Fed2 Map Studio is an independent community project and is not an official Federation 2 product.</p>
+      <p>The download page is <a href="https://github.com/ralphcma/fed2-map-studio-releases/blob/main/LICENSE">MIT licensed</a>. Every application release includes its own license and third-party notices.</p>
+    </footer>
+  </main>
+</body>
+</html>
